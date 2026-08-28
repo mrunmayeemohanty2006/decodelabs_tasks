@@ -31,12 +31,18 @@ The project demonstrates:
 
 ---
 
-## Task Submission
+###DecodeLabs AI Internship — Project 2
 
-Additional DecodeLabs tasks will be added to this repository as they are completed.
+Iris Flower Classification using K-Nearest Neighbors
+📌 Project Overview
 
-## Author
+This project implements a supervised machine learning classification model using the K-Nearest Neighbors (KNN) algorithm.
 
-Mrunmayee Mohanty
+The goal is to classify Iris flowers into one of three species based on four physical measurements:
 
-DecodeLabs Internship Program
+Sepal length
+Sepal width
+Petal length
+Petal width
+
+This project was completed as Project 2 of the DecodeLabs Artificial Intelligence Internship.
