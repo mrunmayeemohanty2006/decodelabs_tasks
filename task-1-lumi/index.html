@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Lumi - Rule-Based AI Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="chatbot">
+
+        <header class="chat-header">
+
+            <div class="bot-info">
+
+                <div class="bot-avatar">
+                    L
+                </div>
+
+                <div>
+                    <h1>Lumi</h1>
+                    <p>Rule-Based AI Chatbot</p>
+                </div>
+
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Online
+            </div>
+
+        </header>
+
+
+        <main
+            class="chat-container"
+            id="chatContainer"
+        >
+
+            <div
+                class="welcome-screen"
+                id="welcomeScreen"
+            >
+
+                <div class="welcome-avatar">
+                    L
+                </div>
+
+                <h2>Hi, I'm Lumi</h2>
+
+                <p>
+                    Your simple rule-based AI assistant.
+                    Ask me something to get started.
+                </p>
+
+            </div>
+
+        </main>
+
+
+        <div class="suggestions">
+
+            <button onclick="sendSuggestion('hello')">
+                Hello
+            </button>
+
+            <button onclick="sendSuggestion('what is python')">
+                What is Python?
+            </button>
+
+            <button onclick="sendSuggestion('what is ai')">
+                What is AI?
+            </button>
+
+            <button onclick="sendSuggestion('help')">
+                Help
+            </button>
+
+        </div>
+
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+
+            <button
+                id="sendButton"
+                onclick="sendMessage()"
+            >
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
